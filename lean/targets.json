@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010942-C6A1-ErdosSchutteTournamentExactFormula",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2e7cd813060ac0f255ec3bb694a44c1523cebf66104fd33c241886b97d5daf04",
+      "source": {
+        "revision": "82362eb53760d3f77c0aa6f3d966e1ab0eb852cf",
+        "path": "README.md",
+        "sha256": "96c1e3e69939f2af86777a590dee7bad9c731b5dce0d58f834825208bc8bc0a6",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, p. 221, the proposed equality after the one- and two-vertex-set cases",
+        "prior_credit": "Erdős suggested the equality in 1963. Esther and George Szekeres disproved it in 1965 by showing that parameter three has minimum order nineteen, whereas the formula gives fifteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $k$, the smallest admissible order is $2^{k+1}-1$.",
+          "title": "Erdős’s proposed exact formula for Schütte’s tournament minimum",
+          "value": "A verified counterexample certifies the failure of the proposed equality for a specific positive parameter."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，最小可行阶数都是 $2^{k+1}-1$。",
+          "title": "Erdős 对 Schütte 竞赛图最小阶提出的精确公式",
+          "value": "一个经验证的反例即可确定这一等式在某个正整数参数下失败。"
+        }
+      }
+    }
+  }
 }
